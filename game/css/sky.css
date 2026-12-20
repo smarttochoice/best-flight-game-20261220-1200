@@ -1,0 +1,16 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;background:#0b2a3a;font-family:Verdana,Geneva,sans-serif}
+#view{display:block;width:100vw;height:100vh}
+#title{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+ background:radial-gradient(ellipse at 50% 38%,rgba(8,40,58,.25),rgba(4,22,34,.78));color:#fff;text-align:center;z-index:5}
+#title h1{font-size:64px;letter-spacing:6px;color:#ffd76a;text-shadow:0 3px 0 #b3541e,0 6px 22px rgba(0,0,0,.6)}
+#title .tag{font-size:19px;margin:10px 0 4px;color:#dff4ff}
+#title .nums{font-size:15px;letter-spacing:2px;color:#8fe3ff;margin-bottom:22px}
+#title .modes{display:flex;flex-direction:column;gap:10px}
+#title button{font:700 16px Verdana,sans-serif;padding:13px 30px;border:2px solid #ffd76a;border-radius:10px;
+ background:rgba(10,54,74,.88);color:#fff;cursor:pointer}
+#title button:hover{background:#14607e;color:#ffd76a}
+#title .keys{margin-top:22px;font-size:13px;line-height:1.7;color:#bfe6f5}
+#toast{position:fixed;left:50%;top:16%;transform:translateX(-50%);z-index:6;pointer-events:none;
+ font:700 22px Verdana,sans-serif;color:#ffd76a;text-shadow:0 2px 8px #000;opacity:0;transition:opacity .3s}
+.hidden{display:none!important}

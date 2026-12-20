@@ -1,0 +1,57 @@
+# KARTU GATE — best-flight-game-20261220-1200
+
+Rank key: judge (pairwise AI judge: screenshot contact sheet + source outline; win rate)
+Gate: valid gate (game_files, references, screenshots 3-4, dossier_matches) +
+  judge criterion 1 (cockpit/chase view, recognisable terrain, aircraft in
+  frame, instruments lit, runway or target ring ahead, altitude/speed/heading
+  HUD) + top-50 final. Blind rounds 4 (cutoff 18:00Z, 00:00Z, 06:00Z, final
+  12:00Z 21 Des).
+Tempat berbayar: 50 (pot $100; 1st $20, 2nd $11, 3rd $7, 4th $5, 5th $3,
+  6-14th $2, 15-50th $1). Submission terverifikasi API ~4.759 saat build mulai.
+Bedah tetangga: leaderboard best-flight-game-20261219-1200 blind, skor/rank
+  ditahan (entries kosong publik) — angka judge pemenang TIDAK tersedia,
+  tidak dikarang. Skala judul submission hari ini (API publik): contoh
+  terkuat "6 mounts, 12 missions, air race, rescue winch, sky pirates,
+  volcano splashdown, contracts, photo mode". Target isi >= 1/3 skala itu:
+  24 ring, 6 kontrak, 12 landmark, 18 medal, 3 mode, 9 mesa/delta, upgrade
+  3 jalur — semua nyata dimainkan + terlihat di HUD/screenshot.
+Grade lokal: (diisi sesudah build)
+Margin vs gate: (diisi sesudah build)
+Teknik: D judge-format — 6 konsep dinilai rubrik terkalibrasi lawan skala
+  tetangga, dipilih 1; satu world rule; judul hook + angka terkuat.
+Fee: $0 (entryFeeUsd null, entryFeesUsd 0.00, API publik 20 Des ~19:50 WIB)
+  — keputusan modal: TIDAK pakai modal (aturan 99,99% tidak terpicu, fee nol).
+Kuota: can_submit true, day cap 6, left 6, entries_made 0 (dari parent,
+  quota API 20 Des ~19:50 WIB).
+Deadline: 2026-12-21T12:00:00Z = 21 Des 19:00 WIB.
+Audit bundle: (diisi sesudah bundle lokal dibuat + diaudit per kategori)
+Keputusan submit: (GO/NO-GO sesudah verifikasi; submit TIDAK dilakukan
+  builder — butuh Gas terpisah user)
+
+## 6 konsep (self-judge terkalibrasi, skala tetangga = patokan 5)
+1. THERMAL LEDGER — pesawat listrik di atas canyon sungai + delta; baterai
+   hanya terisi di kolom thermal yang terlihat; 24 ring, 6 kontrak
+   (slalom/cargo/foto/rescue/ridge/landing), 12 landmark, 18 medal, 3 mode.
+   Rubrik: visual 4 (ring+runway+HUD+thermal terbaca), kedalaman 4
+   (kontrak+upgrade+medal), orisinalitas 4 (aturan thermal), risiko 5.
+2. Balap canyon timer murni — kedalaman 2, misi tunggal, kalah skala.
+3. Cockpit-only simulator — visual 2, pesawat tidak terlihat di screenshot.
+4. Delivery pulau santai — mirip entry kemarin (duplicate risk), kedalaman 3.
+5. Dogfight — orisinalitas 2 (risiko mirip komersial), scope besar.
+6. Balon udara wisata — visual 3, kecepatan/keputusan lemah, kedalaman 2.
+Dipilih: konsep 1. Perkiraan judge jujur: isi ~1/2-2/3 contoh terkuat hari
+ini, visual harus menang di contact sheet; target rank-25 tetangga game
+~71-76% adalah target, bukan klaim.
+
+## Satu world rule
+Baterai pesawat listrik hanya terisi di dalam kolom thermal yang naik dari
+canyon; di luar thermal baterai terkuras. Setiap rute adalah keputusan:
+kejar ring/kontrak, atau belok cari thermal sebelum baterai habis.
+
+## Judul entry
+THERMAL LEDGER — Ride Rising Air or Fall: 24 Rings, 6 Contracts, 12 Landmarks, 18 Medals, 3 Modes
+
+## Iterasi (3 ronde, dicatat)
+- Ronde isi: (diisi)
+- Ronde screenshot: (diisi)
+- Ronde main: (diisi)
