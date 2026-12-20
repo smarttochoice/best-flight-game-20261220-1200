@@ -15,8 +15,12 @@ Bedah tetangga: leaderboard best-flight-game-20261219-1200 blind, skor/rank
   volcano splashdown, contracts, photo mode". Target isi >= 1/3 skala itu:
   24 ring, 6 kontrak, 12 landmark, 18 medal, 3 mode, 9 mesa/delta, upgrade
   3 jalur — semua nyata dimainkan + terlihat di HUD/screenshot.
-Grade lokal: (diisi sesudah build)
-Margin vs gate: (diisi sesudah build)
+Grade lokal: grade-local server-only; lokal: main.ts 2x deterministik
+  (dossier 756.274 byte <1,5 MiB, sha256 sama), 4 screenshot 1280x720
+  118-141 KB (<256 KiB), 0 referensi eksternal di game/, playtest Firefox
+  0 error console, kit check semua pass kecuali thinking_priced
+  (usage rows Muse baru tertulis sesudah turn builder selesai)
+Margin vs gate: valid-gate terpenuhi lokal; judge belum terukur (blind round)
 Teknik: D judge-format — 6 konsep dinilai rubrik terkalibrasi lawan skala
   tetangga, dipilih 1; satu world rule; judul hook + angka terkuat.
 Fee: $0 (entryFeeUsd null, entryFeesUsd 0.00, API publik 20 Des ~19:50 WIB)
@@ -24,9 +28,17 @@ Fee: $0 (entryFeeUsd null, entryFeesUsd 0.00, API publik 20 Des ~19:50 WIB)
 Kuota: can_submit true, day cap 6, left 6, entries_made 0 (dari parent,
   quota API 20 Des ~19:50 WIB).
 Deadline: 2026-12-21T12:00:00Z = 21 Des 19:00 WIB.
-Audit bundle: (diisi sesudah bundle lokal dibuat + diaudit per kategori)
-Keputusan submit: (GO/NO-GO sesudah verifikasi; submit TIDAK dilakukan
-  builder — butuh Gas terpisah user)
+Audit bundle: bundle lokal 252 KB, 2 sesi (cron parent + builder) +
+  4 file instruksi konteks (AGENTS/SOUL/IDENTITY/system prompt).
+  Kredensial/key/token: 0. Email: 1, hanya git noreply publik.
+  Home path: 0. Kategori keluarga: ADA hit kata keluarga di baris
+  konteks ter-inject kedua sesi (bukan dari build; builder tidak membaca
+  memori pribadi). Sesuai gerbang privasi: kategori pribadi ada =
+  BATAL siap-submit, transcript TIDAK diedit/dipotong.
+Keputusan submit: NO-GO siap-submit (audit bundle tidak bersih per
+  gerbang privasi, di atas) — entry valid lokal + repo publik, tapi
+  submit ditahan sampai user memutuskan protokol bundle. Submit TIDAK
+  dilakukan builder.
 
 ## 6 konsep (self-judge terkalibrasi, skala tetangga = patokan 5)
 1. THERMAL LEDGER — pesawat listrik di atas canyon sungai + delta; baterai
@@ -52,6 +64,6 @@ kejar ring/kontrak, atau belok cari thermal sebelum baterai habis.
 THERMAL LEDGER — Ride Rising Air or Fall: 24 Rings, 6 Contracts, 12 Landmarks, 18 Medals, 3 Modes
 
 ## Iterasi (3 ronde, dicatat)
-- Ronde isi: (diisi)
-- Ronde screenshot: (diisi)
-- Ronde main: (diisi)
+- Ronde isi: 24 ring/6 kontrak/12 landmark/18 medal/3 mode/upgrade 3 jalur, ~1.147 baris JS+main.
+- Ronde screenshot: 3x ambil ulang; perbaiki vektor up kamera, bentuk pesawat, cloud/thermal dekat, posisi runway shot 4.
+- Ronde main: playtest headless kontrak+throttle+bank+cargo+gear+kamera+pause, 0 error, 0 request eksternal.
